@@ -1,0 +1,69 @@
+\begin{thebibliography}{1}
+
+\bibitem{clark}
+Pete~L. Clark.
+\newblock An \textquotedblleft anti-{H}asse principle\textquotedblright\ for
+  prime twists, 2006.
+\newblock \href{https://arxiv.org/abs/math/0609465}{arXiv:math/0609465}.
+
+\bibitem{clarkwatson}
+Pete~L. Clark and Lori~D. Watson.
+\newblock {ABC} and the {H}asse principle for quadratic twists of hyperelliptic
+  curves.
+\newblock {\em Comptes Rendus Math\'ematique}, 356:911--915, 2018.
+\newblock \href{https://doi.org/10.1016/j.crma.2018.07.007}{Publisher's text}.
+
+\bibitem{faltings}
+Gerd Faltings.
+\newblock Endlichkeitss\"atze f\"ur abelsche {V}ariet\"aten \"uber
+  {Z}ahlk\"orpern.
+\newblock {\em Inventiones Mathematicae}, 73:349--366, 1983.
+\newblock \href{https://doi.org/10.1007/BF01388432}{doi:10.1007/BF01388432}.
+
+\bibitem{faltingscorr}
+Gerd Faltings.
+\newblock Erratum: {E}ndlichkeitss\"atze f\"ur abelsche {V}ariet\"aten \"uber
+  {Z}ahlk\"orpern.
+\newblock {\em Inventiones Mathematicae}, 75:381, 1984.
+\newblock \href{https://doi.org/10.1007/BF01388572}{doi:10.1007/BF01388572}.
+
+\bibitem{heathbrown}
+D.~R. Heath-Brown.
+\newblock A mean value estimate for real character sums.
+\newblock {\em Acta Arithmetica}, 72:235--275, 1995.
+\newblock
+  \href{https://doi.org/10.4064/aa-72-3-235-275}{doi:10.4064/aa-72-3-235-275}.
+
+\bibitem{poonen}
+Bjorn Poonen.
+\newblock {\em Rational Points on Varieties}, volume 186 of {\em Graduate
+  Studies in Mathematics}.
+\newblock American Mathematical Society, 2017.
+\newblock \href{https://math.mit.edu/~poonen/papers/Qpoints.pdf}{Author's
+  text}.
+
+\bibitem{siksekstoll}
+Samir Siksek and Michael Stoll.
+\newblock Partial descent on hyperelliptic curves and the generalized {F}ermat
+  equation {$x^3+y^4+z^5=0$}.
+\newblock {\em Bulletin of the London Mathematical Society}, 44:151--166, 2012.
+\newblock \href{https://doi.org/10.1112/blms/bdr086}{doi:10.1112/blms/bdr086}.
+
+\bibitem{stevenhagen}
+Peter Stevenhagen and Hendrik~W. Lenstra, Jr.
+\newblock Chebotar\"ev and his density theorem.
+\newblock {\em The Mathematical Intelligencer}, 18(2):26--37, 1996.
+\newblock
+  \href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1996d/cheb.pdf}{Authors'
+  text}.
+
+\bibitem{lmfdbpoints}
+{The LMFDB Collaboration}.
+\newblock Genus two curves over {$\mathbb Q$}, complete rational-point records
+  \texttt{288000.a.288000.1} and \texttt{36000.a.288000.1}, 2026.
+\newblock \href{https://www.lmfdb.org/Genus2Curve/Q/288000/a/288000/1}{First
+  record}, \href{https://www.lmfdb.org/Genus2Curve/Q/36000/a/288000/1}{second
+  record}, \href{https://www.lmfdb.org/Genus2Curve/Q/Reliability}{verification
+  conventions}. Accessed 2 December 2026.
+
+\end{thebibliography}

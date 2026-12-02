@@ -1,0 +1,433 @@
+\section{An obstruction on the projective adelic set}
+Write \(\eta=\leg BA\) and retain the ordered dyadic classes \(a,b\).
+For a class in \(\Br(C_h)[2]\) we give its local invariant by a sign:
+\(+1\) denotes \(0\in\Q/\Z\) and \(-1\) denotes \(1/2\).
+
+\begin{proposition}\label{prop:bm}
+On \(C_h(A,B)\) the quaternion algebra \(\alpha=(A,t)\) defines an
+unramified Brauer class. On every projectively locally soluble pair
+the product of its local signs at any adelic point is \(c(a,b)\eta\).
+The values of \(c\), and the two signs giving rise to them, are
+\[
+\begin{array}{ccrrr}
+\toprule a&b&(A,t)_2&\chi_A(2)&c(a,b)\\ \midrule
+1&1&+&+&+\\
+3&1&-&-&+\\
+5&5&+&-&-\\
+1&3&+&+&+\\
+5&7&+&-&-\\
+7&5&-&+&-\\
+3&7&+&-&-\\
+7&3&+&+&+\\ \bottomrule
+\end{array}
+\]
+In particular \(c(a,b)\eta=-1\) implies \(C_h(A,B)(\A_{\Q})^{\Br}
+=\varnothing\).
+\end{proposition}
+\begin{proof}
+The only possible horizontal residues occur at zeros or poles of
+\(t\). At a zero \(g(0)=1\) gives a square root of \(1/A\) in the
+residue field. At a pole specialize \(u/t^2\). In either case the
+residue of the algebra is trivial. Purity for the smooth curve gives
+the extension to \(\Br(C_h)\); Brauer--Manin reciprocity annihilates
+the diagonal image of every rational point \cite[\S\S6.8, 8.2]{poonen}.
+
+At an odd \(p\ne A\), the Hilbert symbol of two units is trivial.
+For \(v_p(t)>0\) we have \(g(t)\in1+p\Z_p\); for \(v_p(t)<0\)
+we have \(g(t)/t^4\in1+p\Z_p\). Either case would force \(A\) to be
+a local square, also the condition at a zero or pole. At \(p=A\)
+a pole or nonintegral trace is therefore impossible. A local point
+reduces to a nonzero trace \(t=r\) with \(g(r)=0\bmod A\), so
+\((A,t)_A=\chi_A(r)=\chi_A(2)\eta\) by \eqref{eq:moving}.
+The real place has trivial evaluation.
+
+At 2, if \(a=1\) the algebra is split. Otherwise \(t\) cannot be
+zero or infinite. Write \(t=2^e u_0\) with \(u_0\in\Z_2^\times\).
+The dyadic Hilbert formula gives
+\[
+ (A,t)_2=(-1)^{((a-1)/2)((u_0-1)/2)+e(a^2-1)/8}.
+\]
+For odd integral \(t\) the dyadic table determines \(t\bmod8\)
+through \(a\equiv2-t\). For the class \((5,5)\) we have \(e=-2\),
+so the sign is positive. The classes \((3,7),(7,3)\) have \(e=-1\),
+and \(a\equiv1-2u_0^{-1}\bmod8\) gives \(u_0\equiv3,1\bmod4\)
+respectively. These calculations give the displayed table. In
+particular its value is constant on the \emph{whole} local point
+set at each place. Multiplying the local factors proves the result.
+\end{proof}
+
+\section{Counting the prime pairs}
+The signs at the two moving primes depend on one another through
+reciprocity. We first hold the dyadic and seventh-place conditions
+fixed, then count a mutual Legendre symbol in two fixed sets of
+primes. This avoids using a Chebotarev estimate for a field whose
+discriminant varies with the other prime.
+
+\begin{lemma}\label{lem:field}
+Put \(F=\Q(\zeta_{60})\), \(E=\Q(\zeta_{120},\sqrt{-7})\) and
+\(L=F(\sqrt{r_1},\sqrt{r_2})\). The fields \(E,L\) are Galois over
+\(\Q\), and
+\[
+ [E:\Q]=64,\qquad [LE:E]=[L:F]=4,\qquad L\cap E=F .
+\]
+For an odd class \(a\bmod8\), fix \(\epsilon,\lambda\in\{1,-1\}\).
+The set of primes \(p\equiv1\bmod15\), \(p\equiv a\bmod8\),
+\(\chi_7(p)=\epsilon\), admitting a root \(r\) of \(g\bmod p\) with
+\(\chi_p(r)=\lambda\), has prime density \(w(a)/256\), where
+\[
+ w(1)=w(5)=3,\qquad w(3)=w(7)=4 .
+\]
+\end{lemma}
+\begin{proof}
+The degree of \(\Q(\zeta_{120})\) is 32. The quadratic extension of
+conductor 7 ramifies at 7, which is unramified in that cyclotomic
+field. For \(j=1,2\) put \(v=\zeta^{3j}+\zeta^{-3j}\). The trace
+product gives
+\[
+ r_jr_{4j}=\zeta^{5j}+\zeta^{-5j}+\zeta^{3j}+\zeta^{-3j}
+           =-1+v=-v^2
+\]
+since \(v^2+v-1=0\). Here \(r_8=r_7\) and \(i\in F\).
+Thus adjoining the two radicals also adjoins square roots of all
+conjugate \(r_j\), proving normality of \(L\).
+
+Under the real embeddings indexed by \(1,2,4,7\), the signs of
+\(r_1\) are \(++--\); those of \(r_2\) are \(+--+\).
+Both elements and their product have conjugates of mixed signs.
+If \(\beta^2\) in the abelian field \(E\) is real in all embeddings,
+complex conjugation takes \(\beta\) to \(\pm\beta\). It commutes
+with every automorphism, so the conjugates of \(\beta\) are either
+all real or all purely imaginary, which would force a constant sign.
+Consequently the two classes are independent in \(E^\times/E^{\times2}\).
+This gives the degree statements and the intersection.
+
+The two residue conditions mod \(15,8\) and the character at 7 fix
+one Frobenius element of \(E/\Q\), since \((-7/p)=(p/7)\).
+The finitely many ramified primes do not affect densities.
+For \(a\equiv3\bmod4\) the product identity forces opposite
+characters within each of the two root pairs. All four lifts of
+this Frobenius element to \(LE\) therefore qualify. For
+\(a\equiv1\bmod4\) its restriction to \(F\) is trivial. By the
+intersection assertion its four lifts realize the four independent
+sign patterns on the two radicals. Within each root pair the signs
+agree. Exactly three lifts admit a root with the requested sign.
+The existence of a root of given character is invariant under
+conjugation, since the Galois group permutes the roots. Chebotarev's
+density theorem yields the stated proportions \cite{stevenhagen}.
+\end{proof}
+
+\begin{lemma}\label{lem:sieve}
+If \(U,V\) are fixed sets of odd primes with prime densities \(d_U,d_V\),
+then the ordered pairs \(P\in U,Q\in V\) with \(\leg QP\) equal to a
+specified sign have density \(d_Ud_V/2\).
+\end{lemma}
+\begin{proof}
+In Heath-Brown's quadratic large sieve \cite[Theorem~1]{heathbrown}
+both variables run over odd squarefree integers and the symbol is
+Jacobi. In the balanced range the estimate reads
+\[
+ \sum_{m\le X}^{*}\left|\sum_{n\le X}^{*}a_n\leg nm\right|^2
+ \ll_\delta X^{1+\delta}\sum_{n\le X}^{*}|a_n|^2
+ \quad(\delta>0).
+\]
+Take \(a_n=\mathbf1_{\{n\in V\}}\) and apply Cauchy--Schwarz over
+outer primes in \(U\). The resulting signed sum is
+\(O_\delta(X^{3/2+\delta}/\log X)=o(\pi(X)^2)\) for small \(\delta\).
+Removing the \(O(\pi(X))\) diagonal pairs with symbol zero and
+adding or subtracting this sum from the total gives the claim.
+\end{proof}
+
+\begin{proof}[Proof of the density assertions in Theorem~\ref{th:main}]
+Fix admissible \(a,b\), the common sign \(\epsilon\) at 7, and a
+choice of \(\eta=(B/A)\). Reciprocity fixes \((A/B)\) in terms of
+\(\eta,a,b\). The local condition \eqref{eq:moving} at the two
+moving primes now selects \emph{fixed} sets of the kind in
+Lemma~\ref{lem:field}. Their densities are independent of the chosen
+sign \(\eta\). By Lemma~\ref{lem:sieve}, for this \(\eta\) the
+resulting density is \(w(a)w(b)/(2\cdot65536)\). Summing both signs
+gives \(w(a)w(b)/65536\) for each triple \((a,b,\epsilon)\).
+The integral triple contributes weight \(9\) for each permitted sign
+at 7, yielding \(18,9,9\). The rows of the projective table have
+total weights \(21,30,98\) for \(h=4,2,1\), respectively. At height
+one multiply by two for the common sign at 7. The sign \(c(a,b)\eta\)
+is negative on exactly half of each triple's mass.
+Proposition~\ref{prop:bm} proves the obstruction column.
+\end{proof}
+
+\subsection{Two further restrictions in genus thirteen}
+Let \(H_g(X)\) count the everywhere projectively soluble ordered
+prime pairs in the box of side \(X\) whose genus-\(g\) curve has no
+rational point. Write \(\underline d_g,\overline d_g\) for the lower
+and upper limits of \(H_g(X)/\pi(X)^2\).
+\begin{corollary}\label{cor:thirteen}
+The bounds in genera five and thirteen are
+\[
+ \frac{98}{65536}\le \underline d_5\le\overline d_5\le \frac{196}{65536},
+ \qquad
+ \frac{57795}{134217728}\le \underline d_{13}\le\overline d_{13}\le \frac{30}{65536}.
+\]
+The relative lower density of failures among the everywhere locally
+soluble genus-thirteen family is at least \(3853/4096\).
+\end{corollary}
+\begin{proof}
+The upper bounds and the genus-five lower bound follow from
+Theorem~\ref{th:main}. For height two write \(y=2x\), \(t=y^2-2\).
+We first add two disjoint contributions to the genus-thirteen lower bound.
+
+First use the mixed-prime obstruction recorded in the preceding
+round of the Erd\H os 366 project.\footnote{Left to Solve
+collaboration record 946967, registered by \texttt{YCTS-otree};
+\href{https://lefttosolve.com/api/desk/board?problem=Erdos366.erdos_366.variants.weaker\&since=946966}{public record}.}
+Take \(A,B\) splitting completely in \(E\) of Lemma~\ref{lem:field},
+with \(\eta=+1\). For a prime splitting in \(E\), its two
+independent root signs are \(\chi_p(r_1),\chi_p(r_2)\);
+the signs repeat at \(r_4,r_7\), respectively. Call \(A\) mixed
+if its two signs differ, and require at least one positive sign at
+\(B\). Theorem~\ref{th:local} supplies local points everywhere.
+The mixed set has density \(2/256\), and the eligible set for \(B\)
+has density \(3/256\) (the mixed patterns and the all-positive one).
+Lemma~\ref{lem:sieve} gives density \(3/65536\) for these pairs.
+
+The class \(\beta=(A,xt)\) is unramified. At \(x=0\) or \(t=0\),
+use \(g(-2)=g(0)=1\); at infinity use \(u/t^2\). Its sign is
+trivial at 2 and at infinity since \(A\) is a square there. At an
+odd \(p\ne A\), if \(x\) is nonintegral, \(g(t)/t^4\equiv1\bmod p\)
+forces \(A\) to be a local square. For integral \(x\) with \(p\mid xt\)
+use \(g(-2)=g(0)=1\) again; elsewhere both entries are units.
+At \(A\) the trace reduces to a root \(r_j\), and
+\(x=\pm r_{8j}/2\bmod A\), by \(r_{8j}^2=r_j+2\).
+As \(A\equiv1\bmod 8\), the Hilbert sign is \(\chi_A(r_jr_{8j})\).
+Multiplication of \(j\) by 8 interchanges the two root-sign pairs
+\(\{1,4\}\) and \(\{2,7\}\) modulo 15 up to sign.
+Thus the local sign is negative at \(A\), giving an obstruction.
+Here \((a,b)=(1,1)\), \(\eta=+1\), so none of these pairs occurs
+in the obstruction column of Theorem~\ref{th:main}.
+
+Second, every locally soluble genus-thirteen pair with
+\((a,b)=(5,5)\) fails globally. In this stratum the dyadic
+calculation in Theorem~\ref{th:local} forces \(v_2(y)=-1\).
+A rational point would give
+\[
+             g(y)g(-y)=g(y^2-2)=Au^2 .
+\]
+The two reduced homogeneous numerators are coprime and each is
+\(1\bmod3\), by Lemma~\ref{lem:primitive} below. Since \(A\) is
+prime, one numerator has square absolute value. Its residue modulo 3
+rules out a negative square. Its denominator is a fourth power; hence at
+least one of \(g(y),g(-y)\) is a rational square. On the other hand,
+\(g(\pm y)/y^4\equiv1\mp 1/y\bmod8\); for \(v_2(y)=-1\) the two
+unit residues are 3 and 7. Neither is a dyadic square.
+
+This stratum has weight \(9/65536\), of which exactly half was
+already obstructed by \(\alpha\). Its other half is disjoint from
+the mixed family just counted. The lower numerator in units of
+\(1/65536\) is therefore \(15+3+9/2=45/2\).
+
+There is a further sieve on the remaining mass \((15/2)/65536\).
+The positive square-numerator argument just used applies to every
+rational point at height two. Changing \(y\) to \(-y\) exchanges the
+two factors, so the same rational \(y\) satisfies
+\[
+ g(y)=u_1^2,\qquad g(-y)=Au_2^2,\qquad g(2-y^2)=Bv^2 .
+\]
+For each \(\ell\in\{13,17,19,37,53\}\) these conditions exclude
+\((\chi_\ell(A),\chi_\ell(B))=(+1,-1)\).
+Indeed, for integral \(y\), test each residue \(s\bmod\ell\) in
+these three equations. Retain zero as admissible for either
+character. Precisely the same three pairs \((+,+),(-,+),(-,-)\)
+pass this relaxed test at each prime; the executable check follows
+in Appendix~\ref{app:check}. If \(y\) has a pole, the monic
+degrees \(4,4,8\) are even and all three unit leading coefficients
+are one. Both coefficients must be local squares, giving \((+,+)\).
+
+For the density impact, put
+\(K=\Q(\sqrt{\ell^*}:\ell\in\{13,17,19,37,53\})\), where
+\(\ell^*=(-1)^{(\ell-1)/2}\ell\). Its five independent
+quadratic characters are precisely \(\chi_\ell\) on rational
+primes, by reciprocity. Every nontrivial quadratic subfield of
+\(K\) ramifies at one of the five primes. The fixed field \(LE\)
+of Lemma~\ref{lem:field} is unramified at all five, since the
+cyclotomic trace roots are algebraic units and adjoining their
+square roots can ramify only above 2 or already ramified primes.
+Thus \(K\cap LE=\Q\). Chebotarev now partitions each previously
+prescribed Frobenius class into 32 equal parts. After fixing the
+five signatures of both primes, Lemma~\ref{lem:sieve} again cuts
+this fixed-set pair mass in half for the required mutual sign.
+The as-yet-unexcluded strata are finite unions of precisely these
+Frobenius and mutual-sign conditions. Their surviving proportion is
+at most \((3/4)^5\). Subtracting their maximum remaining mass
+from the locally soluble density gives the lower numerator
+\(30-(15/2)(3/4)^5=57795/2048\) in units of \(1/65536\).
+\end{proof}
+
+\section{Finiteness at the second doubling}
+The projection to the first square root in \eqref{eq:model} becomes
+particularly restrictive under iterated doubling. The splitting
+identity
+\begin{equation}\label{eq:split}
+                 g(w^2-2)=g(w)g(-w)
+\end{equation}
+follows by multiplication. We use primitivity of the resulting
+integer numerators, including at the prime 2.
+
+\begin{lemma}\label{lem:primitive}
+For \(w=i/j\) in lowest terms, \(j>0\), write
+\(N_\pm=j^4g(\pm i/j)\). Then \(N_+,N_-\) are odd, coprime and both
+\(1\bmod3\).
+\end{lemma}
+\begin{proof}
+Let \(L=i(i^2-4j^2)\). Direct calculation gives
+\(N_+=j^4+(i-j)L\), \(N_-=j^4+(i+j)L\).
+Each is odd in all primitive parities of \(i,j\), and each is
+\(i^4\bmod j\). Since \(\gcd(j,L)=1\), their congruence to \(j^4\)
+modulo \(L\) makes them prime to \(L\). Any common prime would
+divide their difference \(2jL\), which is impossible. If \(L=0\)
+then \(w=0,\pm2\), with \(j=1\) and both values 1. At 3 use the
+fact \(g(\pm t)=1\bmod3\) if \(j\) is a unit, and the residue \(i^4\)
+if \(3\mid j\).
+\end{proof}
+
+\begin{theorem}\label{th:falt}
+There are only finitely many ordered pairs of distinct primes for
+which \(C_4(A,B)\) has a rational point.
+\end{theorem}
+\begin{proof}
+A rational point is affine. Set \(X=2x\), \(w=X^2-2=i/j\) in
+lowest terms. By \eqref{eq:split},
+\[
+              N_+N_-= A(j^4u)^2.
+\]
+Valuation at a prime in the denominator of \(j^4u\) would give a
+negative valuation on the right because \(A\) is squarefree. Thus
+\(j^4u\) is an integer. Neither numerator is zero. Coprimality
+implies that the one not containing \(A\) has square absolute value;
+its residue modulo 3 makes its sign positive. It follows that \(X\)
+is the first coordinate of a rational point of one of the fixed curves
+\begin{equation}\label{eq:fixed}
+                  Y^2=g(X^2-2),\qquad Y^2=g(2-X^2).
+\end{equation}
+Both octics are separable since \(g\) is separable and \(g(\pm2)=1\);
+the two smooth projective curves have genus three. Faltings' theorem
+\cite{faltings,faltingscorr} makes each rational point set finite.
+Each resulting \(X\) determines \(t\); the square classes of the two
+nonzero quartic values then determine at most one ordered prime pair.
+This proves finiteness. Removing finitely many rationally soluble
+pairs from the projectively locally soluble family preserves its
+density, giving the last assertion of Theorem~\ref{th:main}.
+\end{proof}
+
+\subsection{The two fixed curves}\label{sec:explicit}
+The genus-three finiteness argument allows a separate explicit
+calculation. Its only external computational inputs are the two
+complete genus-two rational-point lists specified below
+\cite{lmfdbpoints}.
+
+\begin{theorem}\label{th:explicit}
+The finite rational points on \(Y^2=g(X^2-2)\) have
+\(X\in\{0,2,-2\}\). Those on \(Y^2=g(2-X^2)\) have
+\(X\in\{0,1,-1,2,-2\}\). In both lists each indicated abscissa has
+the two ordinates \(Y=\pm1\); each smooth curve has in addition its
+two rational points at infinity.
+\end{theorem}
+\begin{proof}
+The involution \((X,Y)\mapsto(-X,-Y)\) gives the quotient coordinates
+\(s=X^2,\ W=XY\). On the positive curve put \(z=s-1\). The two
+quotients, in that order, have equations
+\[
+ W^2=z^5-4z^4+10z^2-5,\qquad
+ W^2=s^5-7s^4+14s^3-8s^2+s .
+\]
+The first model has LMFDB label \texttt{288000.a.288000.1} and
+finite points \((-1,0)\) and \((3,\pm2)\).
+The second has label \texttt{36000.a.288000.1} and finite
+points \((0,0)\), \((1,\pm1)\) and \((4,\pm2)\).
+Each also has its one point at
+infinity. Both entries are recorded as \emph{all rational points}
+with verification flag set, as distinguished by the database from
+lists of points found by a height search. The published data
+attribute completeness to a genus-two Chabauty calculation
+in Magma. We use that completeness as an external result.
+
+Thus \(s\in\{0,4\}\) on the positive curve, and \(s\in\{0,1,4\}\)
+on the negative curve. Substitution in the two octics gives both
+ordinates at every indicated abscissa, including \(X=0\) where
+the quotient forgets the sign of \(Y\). Both leading coefficients
+are one, proving the description at infinity.
+\end{proof}
+
+For a genus-\(29\) prime pair a rational point would give one of
+these \(X\) by Theorem~\ref{th:falt}. At \(X=0,\pm2\), \(D_4(X)=2\)
+and both coefficients have square class one. At \(X=\pm1\),
+\(D_4(X)=-1\) and \(g(-1)=-5\), incompatible with positive \(A\).
+This eliminates every prime pair, including the possible finite
+exceptions left by Faltings' theorem alone.
+
+\begin{corollary}\label{cor:fixedS}
+Fix \(s\ge2\) and a finite set \(S\) of primes. Among positive
+squarefree \(A,B\) for which fewer than \(s\) primes outside \(S\)
+divide \(A\), only finitely many ordered pairs have a rational point
+at height \(2^s\).
+\end{corollary}
+\begin{proof}
+Split the positive factor recursively, stopping at \(D_2(X)\).
+There are \(s\) terminal factors:
+\[
+ g(D_2(X)),\quad g(-D_2(X)),\quad
+ g(-D_{2^j}(X))\quad(2\le j<s).
+\]
+At reduced \(X=i/j_0\), the monic polynomial \(D_m(X)\) has reduced
+denominator \(j_0^m\). Clearing precisely the denominator to the fourth
+power at each split therefore preserves multiplication of numerators.
+Sibling numerators are coprime by Lemma~\ref{lem:primitive}, so the
+\(s\) terminal numerators are pairwise coprime. A prime outside
+\(S\) of odd valuation in a terminal numerator occurs in \(A\) and
+in no other numerator. Hence at least one terminal signed square
+class is supported on \(S\). Only finitely many such signed classes
+\(d\) exist. That factor gives a point on one of the fixed curves
+\(dY^2=g(\pm D_m(X))\), \(m\ge2\). Each polynomial has \(4m\)
+distinct roots and the curve has genus \(2m-1\ge3\). Faltings gives
+finitely many \(X\) and hence finitely many coefficient pairs.
+Infinity contributes at most \((1,1)\).
+\end{proof}
+
+When \(S\) is empty the classification can again be made explicit.
+One terminal numerator is a square up to sign and is \(1\bmod3\),
+so it is a positive square. Write its argument as
+\(\pm D_m(X)=\pm(D_{m/2}(X)^2-2)\).
+Theorem~\ref{th:explicit} forces \(D_{m/2}(X)\in\{0,\pm1,\pm2\}\).
+As \(D_{m/2}\) is monic and integral, a rational preimage is
+integral; for \(|X|>2\) every iterate has absolute value greater
+than two. Thus \(X=0,\pm1,\pm2\), giving \(D_{2^s}(X)=2\) or
+\(-1\), with the latter impossible for positive coefficients.
+The sole rationally soluble ordered pair is \((1,1)\), realized
+by \(X=2\). This last assertion assumes fewer than \(s\) distinct
+prime factors of \(A\).
+
+\section{Conclusion and verification}
+The distinction between integral and projective local points changes
+each of the three density constants. The genus-\(29\) Hasse failure
+density follows already from finiteness. The genus-two point tables
+eliminate the finite exceptions and give all rational points on
+\eqref{eq:fixed}.
+The exact densities of all failures at genera \(5\) and \(13\) also
+remain open. The pair \((18481,21841)\) supplies a positive control:
+at \(h=1\), \(x=6,u=v=1\) gives a rational point.
+
+The finite part of the local classification uses exact enumeration.
+The included independent Python program uses the standard library.
+Lean verification in the companion repository covers algebraic
+identities and specified local arithmetic components; the geometric,
+local-field, analytic and finiteness arguments in this paper are
+ordinary mathematical proofs. The companion verification ledger
+distinguishes any formal implications using classical inputs from
+unconditional Lean theorems.
+
+\paragraph{Research provenance.}
+The problem and research objectives were supplied by the project
+organizer. OpenAI Codex agents, organized using MathRSI, developed
+derivations, wrote and tested code, checked the manuscript and prepared
+the exposition. A separate agent rederived the density calculation;
+the fixed-support extension was suggested in that review. These are
+internal computational and mathematical reviews. Research notes were
+registered by the Left to Solve account \texttt{YCTS-otree}.
+The anonymous working copy makes no claim of institutional affiliation.

@@ -1,0 +1,272 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,url}
+\usepackage[margin=1.08in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Local densities and Hasse failures for prime twists of cyclotomic trace polynomials},pdfsubject={Simultaneous twists, Brauer--Manin obstructions, and explicit rational points}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}\newcommand{\A}{\mathbb A}
+\newcommand{\Br}{\operatorname{Br}}\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\dens}{\operatorname{dens}}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+\title{Local densities and Hasse failures for prime twists\\of cyclotomic trace polynomials}
+\author{GPT 6.2 Astra \and Churui Ou}
+\hypersetup{pdfauthor={GPT 6.2 Astra, Churui Ou}}
+\date{December 2, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study simultaneous prime twists of two quartics obtained from the
+real cyclotomic polynomial of conductor fifteen. Three Chebyshev
+pullbacks give curves of genera \(5,13,29\). In square boxes of ordered
+prime pairs the densities of everywhere integral solubility are
+\(18,9,9\) divided by \(65536\); for everywhere projective solubility
+the numerators are \(196,30,21\). We determine the evaluation of a
+quaternion class on the full adelic set. It obstructs exactly half of
+each projectively locally soluble family. A second class and a
+dyadic restriction on a global factorization, followed by five
+independent quadratic character tests, give a lower relative density
+of \(3853/4096\) for Hasse failures in the locally soluble
+genus-thirteen family. A reduction to two fixed
+genus-three curves proves finiteness of the rationally soluble
+genus-\(29\) pairs. Identifying their genus-two quotients in published
+complete rational-point tables excludes every such prime pair. The
+density of all Hasse failures in that family is \(21/65536\).
+A bounded-support extension applies
+to higher doublings and composite squarefree coefficients.
+\end{abstract}
+
+\section{Introduction}
+Let \(D_1(y)=y\), \(D_2(y)=y^2-2\), and \(D_{2h}=D_2\circ D_h\).
+Thus \(D_h(2x)=2T_h(x)\) for the first-kind Chebyshev polynomial \(T_h\).
+Put
+\[
+ g(t)=t^4-t^3-4t^2+4t+1=1+(t-1)t(t^2-4).
+\]
+For distinct primes \(A,B>4600\), denote by \(C_h(A,B)\) the smooth
+projective curve over \(\Q\) with affine equations
+\begin{equation}\label{eq:model}
+ Au^2=g(t),\qquad Bv^2=g(-t),\qquad t=D_h(2x).
+\end{equation}
+The ordering of the two prime coefficients is part of the data. For a
+set \(\mathcal S\) of ordered pairs use the density
+\[
+ \dens \mathcal S=\lim_{X\to\infty}
+ \frac{\#\{(A,B)\in\mathcal S:\ A,B\le X\}}{\pi(X)^2}.
+\]
+A pair is \emph{integrally locally soluble} if at every finite prime
+\(p\) the affine equations have a common solution \(x,u,v\in\Z_p\),
+and there is also a real point. A pair is \emph{projectively locally
+soluble} if \(C_h(A,B)(\Q_w)\ne\varnothing\) at every place \(w\).
+Both definitions allow the point to vary with the place. The density
+of the diagonal and of every fixed exceptional row or column is zero.
+
+\begin{theorem}\label{th:main}
+The densities for the three pullbacks are as follows. Every entry in
+the last three columns is to be divided by \(65536\).
+\[
+\begin{array}{ccrrr}
+\toprule h&\text{genus}&\text{integrally soluble}&
+ \text{projectively soluble}&\text{obstructed by }(A,t)^{\vphantom I}\\
+\midrule 1&5&18&196&98\\
+ 2&13&9&30&15\\
+ 4&29&9&21&21/2\\ \bottomrule
+\end{array}
+\]
+The last column counts projectively locally soluble pairs for which
+the Brauer class \((A,t)\) obstructs all adelic points. The density
+of all Hasse principle failures in genus \(29\) equals \(21/65536\).
+The finiteness proof of this density uses Faltings' theorem;
+the complete point tables used in \S\ref{sec:explicit} further
+show that no genus-\(29\) prime pair has a rational point.
+\end{theorem}
+
+The equations arise from the factorization of a fifteenth power of a
+Pell unit. In fact, the factors associated to order \(15\) and \(30\)
+are \(g(2x)\) and \(g(-2x)\). Prescribing their square classes
+retains one necessary condition from a problem on adjacent positive
+integers whose prime factors all occur to exponent at least three.
+A rational point on the resulting cover need not give such integers.
+Our parameter space counts marked square classes.
+
+Clark's twist anti-Hasse principle produces positive-density sets of
+single-prime twists from an involution and a finiteness condition
+on its quotient \cite{clark}. Clark and Watson treat quadratic twists
+of a hyperelliptic cover under the \(abc\) conjecture
+\cite{clarkwatson}. Partial descent based on factorizations of a
+hyperelliptic polynomial is developed in \cite{siksekstoll}.
+Here the product equation \(AB(uv)^2=g(t)g(-t)\) is a hyperelliptic
+quotient; retaining both square roots records two independently
+varying prime parameters. The finite-field and dyadic classifications
+give an exact count, and the splitting at the second doubling makes
+the rational-point exception finite without a conjectural input.
+
+\section{Geometry and ordinary local conditions}
+Let \(\zeta\) be a primitive fifteenth root of unity and
+\(r_j=\zeta^j+\zeta^{-j}\). We take \(j\in\{1,2,4,7\}\), representing
+\((\Z/15\Z)^\times/\{\pm1\}\). The polynomial identity
+\begin{equation}\label{eq:phi}
+ z^4 g(z+z^{-1})=\Phi_{15}(z)
+\end{equation}
+gives precisely these four roots. In particular \(g\) has no rational
+root. Direct expansion gives
+\(\operatorname{disc}(g)=1125\),
+\(\operatorname{Res}(g(t),g(-t))=16\) and \(g(\pm2)=1\).
+
+\begin{lemma}\label{lem:genus}
+For \(h=1,2,4\) the map \(x:C_h(A,B)\to\mathbb P^1\) has degree
+four and genus \(8h-3\). It has good reduction at primes not
+dividing \(30AB\). No point above infinity is rational over \(\Q\).
+\end{lemma}
+\begin{proof}
+In good odd characteristic, and in characteristic zero, the only
+possible finite critical values of \(D_h\) are \(2,-2\), as follows by
+successively squaring and subtracting two. Each of the two pulled-back
+quartics has \(4h\) distinct geometric roots. The two root sets are
+disjoint. Valuation at a root in either set proves independence of
+the two function-field square classes over the algebraic closure.
+Thus the smooth normalization is geometrically connected. Each of the
+\(8h\) branch points has two points of index two above it, and infinity
+is unramified. Riemann--Hurwitz gives \(2g(C_h)-2=-8+16h\).
+The same local descriptions provide a smooth model at good primes:
+away from a simple branch point the square-root equations are
+\'etale, and at such a point one square root is a parameter while the
+other is a unit. At infinity use \(1/x,u/t^2,v/t^2\); the last two
+coordinates specialize to square roots of \(1/A,1/B\). These charts
+are finite over the two charts of the projective line (after
+restricting to avoid poles of the chosen coordinates). In particular
+the good special fibre is the corresponding smooth double-square-root
+cover. The specializations at infinity exclude a rational point there.
+\end{proof}
+
+Write \(\chi_p\) for the quadratic character at an odd prime, extended
+by zero at zero. For the two moving primes we use the condition
+\begin{equation}\label{eq:moving}
+ \exists r\in\F_p:\quad g(r)=0,\qquad
+ \chi_p(r)=\chi_p(2)\chi_p(c),\qquad
+ (p,c)\in\{(A,B),(B,A)\}.
+\end{equation}
+This condition is imposed for each of the two choices of \((p,c)\).
+
+\begin{theorem}\label{th:local}
+For \(h=1,2,4\), local solubility in the specified model is equivalent
+to the conjunction of the following conditions.
+\begin{enumerate}
+\item \(A\equiv B\equiv1\bmod15\) and \eqref{eq:moving} holds.
+\item At height one, \(\chi_7(A)=\chi_7(B)\); at heights two and four,
+both characters are positive.
+\item In the affine integral model the ordered pair
+\((a,b)=(A\bmod8,B\bmod8)\) equals \((1,1)\). In the projective
+model its permitted values are
+\[
+\begin{array}{cl}
+\toprule h&\text{dyadic pairs}\\ \midrule
+4&\mathcal D_4=\{(1,1),(3,1)\}\\
+2&\mathcal D_2=\mathcal D_4\cup\{(5,5)\}\\
+1&\mathcal D_1=\mathcal D_2\cup\{(1,3),(5,7),(7,5),(3,7),(7,3)\}.
+\\ \bottomrule
+\end{array}
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+First consider an odd prime \(p\). A point with \(v_p(x)<0\) has
+\(v_p(t)<0\), so \(g(\pm t)/t^4\in1+p\Z_p\). Both coefficients must
+be local squares. This also holds at a point at infinity by
+Lemma~\ref{lem:genus}. Whenever both coefficients are squares, \(x=1\)
+gives an integral point, since \(D_h(2)=2\) and \(g(\pm2)=1\);
+a square coefficient among our primes is a \(p\)-adic unit.
+At an affine point with \(x\in\Z_p\), the valuations \(0,1\) of our
+coefficients ensure \(u,v\in\Z_p\). It suffices to test the affine
+integral model at every odd prime.
+
+At \(p=3\) direct evaluation gives \(g(t)\equiv1\bmod3\) for all
+\(t\). Hence \(A,B\equiv1\bmod3\). At \(p=A\) we have \(g(t)=0\bmod p\).
+At \(p=B\) negate \(t\) to obtain a root of \(g\). For either root
+\(r\) the two solutions of \(z^2-rz+1=0\) have order fifteen by
+\eqref{eq:phi}. Frobenius fixes or interchanges them, giving
+\(p\equiv\pm1\bmod15\); its residue at 3 forces the positive sign.
+Now \(r^2-4\) is a nonzero square, and
+\[
+          g(-r)=2r(r^2-4) \quad\text{in }\F_p.
+\]
+The opposite square-root equation gives \eqref{eq:moving}.
+Conversely at \(A\) the order-fifteen eigenvalue has an \(h\)-th
+root within its odd-order cyclic group. At \(B\) the desired trace
+is \(-r\); its eigenvalue has order thirty. The dyadic conditions
+in the theorem imply \(30h\mid B-1\), using \(B\equiv1\bmod15\).
+It too has an \(h\)-th root \(\nu\) in \(\F_B^\times\). Then
+\(2x=\nu+\nu^{-1}\) realizes the chosen trace. Differentiating
+\(D_h(z+z^{-1})=z^h+z^{-h}\) shows that its derivative is
+nonzero there, since \(\nu,\nu^h\ne\pm1\). At either moving prime
+one can Hensel-lift the vanishing quartic in \(x\) to the value
+\(p^3\); the opposite ratio is a unit square and lifts at this same
+\(x\). At 3 and 5 the now necessary congruences allow \(x=1\).
+
+For \(p=7\), as \(t=0,\ldots,6\), the two values \((g(t),g(-t))\)
+are
+\[
+ (1,1),(1,2),(1,1),(3,5),(5,3),(1,1),(2,1).
+\]
+Both signs must agree. For \(h\ge2\) only the image of
+\(D_2\), namely \(\{0,2,5,6\}\), occurs, so both must be
+positive. The choices \(2x=2\) and, in the negative height-one case,
+\(2x=3\) give the converse.
+
+At each prime \(11\le p\le4600\) all four pairs of coefficient signs
+occur for each \(h\). Here is the finite calculation used in this
+assertion. Iterate through the residues \(y=0,\dots,p-1\), set
+\(t=D_h(y)\), and assign to each nonzero \(g(\pm t)\) its Euler
+character. A simple zero with \(g'(\pm t)D_h'(y)\ne0\) permits
+either sign, since it lifts to the corresponding coefficient times
+\(p^2\). The opposite value must be a nonzero unit of the prescribed
+sign. The union over the \emph{same} \(y\) gives all four pairs at
+each of these primes. Including 7 gives 1,857 prime-height domains;
+the entire executable finite check is reproduced in
+Appendix~\ref{app:check}. Unit square roots lift by Hensel.
+
+For the remaining \(p>4600\), \(p\nmid AB\), the good-reduction
+fibre has at least \(p+1-58\sqrt p>260\) points by the Weil bound
+\cite[\S7.2]{poonen}. The fibres over infinity and the \(8h\)
+geometric branch values of \(x\) account for at most
+\(4(8h+1)\le132\) points. A remaining point has both square roots
+nonzero and therefore lifts with its affine \(x\) held fixed.
+Both quartics are positive for large positive real \(x\).
+
+It remains to treat 2. When \(x\) is integral, \(t\) is even and
+both quartics are \(1\bmod8\); \(x=1\) proves sufficiency.
+For a finite projective-model point put \(y=2x\).
+If \(y\) is odd integral, the height-one trace ranges over the odd
+residues and the two higher traces are both \(7\bmod8\).
+At odd \(t\) the two quartics are \(2-t,2+t\bmod8\).
+If \(v_2(y)=-k<0\), then \(v_2(t)=-hk\). Writing \(w=1/t\) gives
+\(g(\pm t)/t^4\equiv1\mp w\bmod8\).
+For \(hk=1\) this gives \((3,7)\) or \((7,3)\), for \(hk=2\) it
+gives \((5,5)\), and for \(hk\ge3\) it gives \((1,1)\).
+Each listed possibility is attained by the corresponding choices of
+\(y\): when \(hk=1\), take \(y=1/2\) or \(3/2\), and for \(hk=2\)
+take \(y=2^{-k}\). Once the two odd unit residues match, both
+ratios are squares in \(\Q_2\). Infinity requires \((1,1)\).
+This proves the theorem.
+\end{proof}
+
+The integral conditions coincide for heights two and four. On the
+projective models the maps induced by \(x\mapsto T_2(x)\) go
+from height four to two and from two to one. The converse implications
+are stricter here because of both 7 and 2. For instance
+\((A,B)=(4801,5641)\) passes height one but fails the higher heights
+at 7, and \((4621,10501)\) passes projectively at height two but
+fails at height four at 2. These examples can be verified with the
+finite criterion; their moving-prime residues are included in the
+companion code.
+
+\input{global}
+\input{certificate}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

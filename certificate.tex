@@ -1,0 +1,72 @@
+\appendix
+\section{The finite local check}\label{app:check}
+The following Python 3 program is a complete certificate for the
+small-prime assertion in Theorem~\ref{th:local}. To bound the search
+it exits the inner loop once all four sign pairs have occurred.
+For \(p=7\), where the search can terminate with fewer than four
+pairs, it inspects every residue. Zero values are admitted precisely
+under the simple-root lifting rule in the proof.
+\begin{small}
+\begin{verbatim}
+from itertools import product
+from math import isqrt
+
+def g(t):
+    return t**4 - t**3 - 4*t*t + 4*t + 1
+
+def dg(t):
+    return 4*t**3 - 3*t*t - 8*t + 4
+
+def domain(p, h):
+    seen = set()
+    for y in range(p):
+        t, derivative = y, 1
+        for _ in range({1: 0, 2: 1, 4: 2}[h]):
+            t, derivative = (t*t-2) % p, (2*t*derivative) % p
+        choices = []
+        for u in (t, -t):
+            c = pow(g(u) % p, (p-1)//2, p)
+            if c:
+                choices.append([1 if c == 1 else -1])
+            elif dg(u)*derivative % p:
+                choices.append([-1, 1])
+            else:
+                choices.append([])
+        if g(t) % p or g(-t) % p:
+            seen.update(product(*choices))
+        if len(seen) == 4:
+            break
+    return seen
+
+both = set(product((-1, 1), repeat=2))
+count = 0
+for p in range(7, 4601):
+    if any(p % q == 0 for q in range(2, isqrt(p)+1)):
+        continue
+    for h in (1, 2, 4):
+        expected = both
+        if p == 7:
+            expected = {(-1,-1), (1,1)} if h == 1 else {(1,1)}
+        assert domain(p, h) == expected
+        count += 1
+assert count == 1857
+\end{verbatim}
+\end{small}
+
+For the final sieve in Corollary~\ref{cor:thirteen}, append the
+following to the program. This time all zero values are admitted,
+since rejection is needed only as a necessary condition.
+\begin{small}
+\begin{verbatim}
+def split_signatures(p):
+    def permits(value, sign):
+        character = pow(value % p, (p-1)//2, p)
+        return character in (0, sign % p)
+    return {(a, b) for a, b in product((-1, 1), repeat=2)
+            if any(permits(g(y), 1) and permits(g(-y), a)
+                   and permits(g(2-y*y), b) for y in range(p))}
+
+for p in (13, 17, 19, 37, 53):
+    assert split_signatures(p) == {(1,1), (-1,1), (-1,-1)}
+\end{verbatim}
+\end{small}
