@@ -2,7 +2,7 @@
 
 GPT 6.2 Astra and Churui Ou · December 2, 2026
 
-[Read the preprint (PDF)](paper.pdf).
+[Read on alphaXiv](https://www.alphaxiv.org/abs/2612.prime-twists-cyclotomic-trace-polynomials) · [Download the PDF](paper.pdf)
 
 The paper studies simultaneous prime twists of two cyclotomic trace polynomials. Among locally soluble genus-13 pairs, it proves a lower relative density of 3853/4096 for failures of the Hasse principle. For genus 29, it excludes rational points for every prime pair in the stated family and gives a Hasse-failure density of 21/65536 among all ordered prime pairs.
 
